@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Out-of-sample Sharpe ratio by half-year, 2012 to 2016</title>
+<desc id="d">2012 H1: 1.03; 2012 H2: 0.64; 2013 H1: 1.04; 2013 H2: 2.86; 2014 H1: 1.78; 2014 H2: 0.96; 2015 H1: 0.06; 2015 H2: -0.76; 2016 H1: 0.68; 2016 H2: -0.16. Mean 0.81.</desc>
+<rect width="880" height="400" rx="8" fill="#191919"/>
+<text x="20" y="34" font-size="17" font-weight="600" fill="#efefef">Most of the edge came from two trending years</text>
+<text x="20" y="56" font-size="13" fill="#9c9c9c">Out-of-sample Sharpe ratio in each half-year test window, 50/200 moving average on five ETFs, after costs</text>
+<line x1="56" x2="730" y1="340.0" y2="340.0" stroke="#303030"/>
+<text x="46" y="344.0" font-size="12" text-anchor="end" fill="#9c9c9c">−1</text>
+<line x1="56" x2="730" y1="276.0" y2="276.0" stroke="#474747"/>
+<text x="46" y="280.0" font-size="12" text-anchor="end" fill="#9c9c9c">0</text>
+<line x1="56" x2="730" y1="212.0" y2="212.0" stroke="#303030"/>
+<text x="46" y="216.0" font-size="12" text-anchor="end" fill="#9c9c9c">1</text>
+<line x1="56" x2="730" y1="148.0" y2="148.0" stroke="#303030"/>
+<text x="46" y="152.0" font-size="12" text-anchor="end" fill="#9c9c9c">2</text>
+<line x1="56" x2="730" y1="84.0" y2="84.0" stroke="#303030"/>
+<text x="46" y="88.0" font-size="12" text-anchor="end" fill="#9c9c9c">3</text>
+<path d="M77.7 276.0V214.1Q77.7 210.1 81.7 210.1H97.7Q101.7 210.1 101.7 214.1V276.0Z" fill="#338ced"/>
+<text x="89.7" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H1</text>
+<text x="123.4" y="382" font-size="12" text-anchor="middle" fill="#9c9c9c">2012</text>
+<path d="M145.1 276.0V239.0Q145.1 235.0 149.1 235.0H165.1Q169.1 235.0 169.1 239.0V276.0Z" fill="#338ced"/>
+<text x="157.1" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H2</text>
+<path d="M212.5 276.0V213.4Q212.5 209.4 216.5 209.4H232.5Q236.5 209.4 236.5 213.4V276.0Z" fill="#338ced"/>
+<text x="224.5" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H1</text>
+<text x="258.2" y="382" font-size="12" text-anchor="middle" fill="#9c9c9c">2013</text>
+<path d="M279.9 276.0V97.0Q279.9 93.0 283.9 93.0H299.9Q303.9 93.0 303.9 97.0V276.0Z" fill="#338ced"/>
+<text x="291.9" y="85.0" font-size="13" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#191919" stroke-width="4" fill="#efefef">2.86</text>
+<text x="291.9" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H2</text>
+<path d="M347.3 276.0V166.1Q347.3 162.1 351.3 162.1H367.3Q371.3 162.1 371.3 166.1V276.0Z" fill="#338ced"/>
+<text x="359.3" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H1</text>
+<text x="393.0" y="382" font-size="12" text-anchor="middle" fill="#9c9c9c">2014</text>
+<path d="M414.7 276.0V218.6Q414.7 214.6 418.7 214.6H434.7Q438.7 214.6 438.7 218.6V276.0Z" fill="#338ced"/>
+<text x="426.7" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H2</text>
+<path d="M482.1 276.0V276.0Q482.1 272.2 485.9 272.2H502.3Q506.1 272.2 506.1 276.0V276.0Z" fill="#338ced"/>
+<text x="494.1" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H1</text>
+<text x="527.8" y="382" font-size="12" text-anchor="middle" fill="#9c9c9c">2015</text>
+<path d="M549.5 276.0V320.6Q549.5 324.6 553.5 324.6H569.5Q573.5 324.6 573.5 320.6V276.0Z" fill="#eb6263"/>
+<text x="561.5" y="341.6" font-size="13" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#191919" stroke-width="4" fill="#efefef">−0.76</text>
+<text x="561.5" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H2</text>
+<path d="M616.9 276.0V236.5Q616.9 232.5 620.9 232.5H636.9Q640.9 232.5 640.9 236.5V276.0Z" fill="#338ced"/>
+<text x="628.9" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H1</text>
+<text x="662.6" y="382" font-size="12" text-anchor="middle" fill="#9c9c9c">2016</text>
+<path d="M684.3 276.0V282.2Q684.3 286.2 688.3 286.2H704.3Q708.3 286.2 708.3 282.2V276.0Z" fill="#eb6263"/>
+<text x="696.3" y="362" font-size="12" text-anchor="middle" fill="#9c9c9c">H2</text>
+<line x1="56" x2="730" y1="224.0" y2="224.0" stroke="#9c9c9c" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="738" y="228.0" font-size="13" fill="#efefef">Average 0.81</text></svg>
