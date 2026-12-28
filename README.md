@@ -13,6 +13,14 @@ is knowing *when a strategy is overfit and why*. This library is engineered
 around that idea: realistic frictions, strict no-look-ahead data flow, and
 walk-forward validation as a first-class feature rather than an afterthought.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/walk-forward-dark.svg">
+  <img alt="Bar chart of the out-of-sample Sharpe ratio in ten half-year windows from 2012 to 2016. The best is 2.86 in the second half of 2013, the worst is -0.76 in the second half of 2015, and the average is 0.81." src="docs/walk-forward-light.svg" width="880">
+</picture>
+
+The same strategy over all of 2010 to 2024 has a Sharpe ratio of 0.78, and simply holding SPY has 0.84. The
+[case study](docs/CASE_STUDY.md) says so, and shows where it breaks.
+
 > Status: `v0.1.0`. Core engine, costs/slippage, metrics, and walk-forward are
 > implemented and tested. See [Roadmap](#roadmap).
 
